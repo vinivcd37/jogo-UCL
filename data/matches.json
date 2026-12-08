@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T23:29:33Z",
+ "updated": "2026-12-08T23:04:07Z",
  "matches": {
   "fd-575323": {
    "season": "2026/27",
@@ -900,6 +900,96 @@
    "status": "FT",
    "hg": 0,
    "ag": 1
+  },
+  "fd-575413": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "Villarreal",
+   "away": "Sabah FK",
+   "status": "FT",
+   "hg": 4,
+   "ag": 2
+  },
+  "fd-575414": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "Viking",
+   "away": "Feyenoord",
+   "status": "FT",
+   "hg": 3,
+   "ag": 2
+  },
+  "fd-575415": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "Barcelona",
+   "away": "Man City",
+   "status": "FT",
+   "hg": 2,
+   "ag": 1
+  },
+  "fd-575416": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "Aston Villa",
+   "away": "PSG",
+   "status": "FT",
+   "hg": 1,
+   "ag": 1
+  },
+  "fd-575417": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "Bayern",
+   "away": "Slavia Praha",
+   "status": "FT",
+   "hg": 3,
+   "ag": 5
+  },
+  "fd-575418": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "status": "FT",
+   "hg": 2,
+   "ag": 1
+  },
+  "fd-575419": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "Roma",
+   "away": "Sporting CP",
+   "status": "FT",
+   "hg": 0,
+   "ag": 0
+  },
+  "fd-575420": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "Man United",
+   "away": "RB Leipzig",
+   "status": "FT",
+   "hg": 1,
+   "ag": 1
+  },
+  "fd-575421": {
+   "season": "2026/27",
+   "date": "2026-12-08",
+   "stage": "Fase de liga",
+   "home": "PAE AEK",
+   "away": "Galatasaray",
+   "status": "FT",
+   "hg": 3,
+   "ag": 3
   },
   "final-2010": {
    "season": "2009/10",

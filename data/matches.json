@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-08T23:04:07Z",
+ "updated": "2026-12-10T02:22:30Z",
  "matches": {
+  "fd-575280": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "status": "FT",
+   "hg": 2,
+   "ag": 4
+  },
+  "fd-575286": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "Dortmund",
+   "away": "Inter",
+   "status": "FT",
+   "hg": 2,
+   "ag": 1
+  },
+  "fd-575290": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "PSV",
+   "away": "Atlético de Madrid",
+   "status": "FT",
+   "hg": 1,
+   "ag": 1
+  },
+  "fd-575295": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "Liverpool",
+   "away": "Porto",
+   "status": "FT",
+   "hg": 1,
+   "ag": 2
+  },
+  "fd-575315": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "RC Lens",
+   "away": "Bodø/Glimt",
+   "status": "FT",
+   "hg": 4,
+   "ag": 0
+  },
+  "fd-575317": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "LASK",
+   "away": "Fenerbahçe",
+   "status": "FT",
+   "hg": 2,
+   "ag": 2
+  },
+  "fd-575322": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "Stuttgart",
+   "away": "Lille",
+   "status": "FT",
+   "hg": 0,
+   "ag": 1
+  },
   "fd-575323": {
    "season": "2026/27",
    "date": "2026-09-08",
@@ -989,6 +1059,26 @@
    "away": "Galatasaray",
    "status": "FT",
    "hg": 3,
+   "ag": 3
+  },
+  "fd-575422": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "Real Betis",
+   "away": "Como 1907",
+   "status": "FT",
+   "hg": 0,
+   "ag": 0
+  },
+  "fd-575423": {
+   "season": "2026/27",
+   "date": "2026-12-09",
+   "stage": "Fase de liga",
+   "home": "Sl. Bratislava",
+   "away": "Shaktar",
+   "status": "FT",
+   "hg": 0,
    "ag": 3
   },
   "final-2010": {
